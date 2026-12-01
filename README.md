@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
 | [1477-product-of-the-last-k-numbers](https://github.com/Aki-max-min/LeetCode/tree/master/1477-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aki-max-min/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Aki-max-min/LeetCode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -101,4 +102,24 @@
 |  |
 | ------- |
 | [1307-ugly-number-iii](https://github.com/Aki-max-min/LeetCode/tree/master/1307-ugly-number-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
+## Union-Find
+|  |
+| ------- |
+| [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
+## Matrix
+|  |
+| ------- |
+| [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
+## Counting
+|  |
+| ------- |
+| [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
 <!---LeetCode Topics End-->
