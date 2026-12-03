@@ -109,10 +109,12 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/Aki-max-min/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/Aki-max-min/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
 ## Union-Find
 |  |
@@ -126,4 +128,16 @@
 |  |
 | ------- |
 | [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
+## Graph Theory
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/Aki-max-min/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/Aki-max-min/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/Aki-max-min/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
