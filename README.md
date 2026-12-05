@@ -15,6 +15,7 @@
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Aki-max-min/LeetCode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/Aki-max-min/LeetCode/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Segment Tree
 |  |
 | ------- |
@@ -60,11 +61,13 @@
 | ------- |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Aki-max-min/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aki-max-min/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/Aki-max-min/LeetCode/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aki-max-min/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3625-stone-removal-game](https://github.com/Aki-max-min/LeetCode/tree/master/3625-stone-removal-game) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/Aki-max-min/LeetCode/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
 | ------- |
