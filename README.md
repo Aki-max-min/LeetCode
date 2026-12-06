@@ -7,6 +7,7 @@
 | [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
 | [1477-product-of-the-last-k-numbers](https://github.com/Aki-max-min/LeetCode/tree/master/1477-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aki-max-min/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2201-valid-arrangement-of-pairs](https://github.com/Aki-max-min/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Aki-max-min/LeetCode/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Aki-max-min/LeetCode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3644-minimum-positive-sum-subarray](https://github.com/Aki-max-min/LeetCode/tree/master/3644-minimum-positive-sum-subarray) |
@@ -114,6 +115,7 @@
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/Aki-max-min/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
+| [2201-valid-arrangement-of-pairs](https://github.com/Aki-max-min/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -135,6 +137,7 @@
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/Aki-max-min/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+| [2201-valid-arrangement-of-pairs](https://github.com/Aki-max-min/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -143,4 +146,16 @@
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/Aki-max-min/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/Aki-max-min/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/Aki-max-min/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/Aki-max-min/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
