@@ -8,6 +8,7 @@
 | [1477-product-of-the-last-k-numbers](https://github.com/Aki-max-min/LeetCode/tree/master/1477-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aki-max-min/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2201-valid-arrangement-of-pairs](https://github.com/Aki-max-min/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/Aki-max-min/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Aki-max-min/LeetCode/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Aki-max-min/LeetCode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3644-minimum-positive-sum-subarray](https://github.com/Aki-max-min/LeetCode/tree/master/3644-minimum-positive-sum-subarray) |
@@ -67,6 +68,7 @@
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aki-max-min/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Aki-max-min/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3625-stone-removal-game](https://github.com/Aki-max-min/LeetCode/tree/master/3625-stone-removal-game) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/Aki-max-min/LeetCode/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Design
@@ -158,4 +160,8 @@
 |  |
 | ------- |
 | [2201-valid-arrangement-of-pairs](https://github.com/Aki-max-min/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Aki-max-min/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
