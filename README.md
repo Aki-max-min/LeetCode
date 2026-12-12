@@ -13,6 +13,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Aki-max-min/LeetCode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3644-minimum-positive-sum-subarray](https://github.com/Aki-max-min/LeetCode/tree/master/3644-minimum-positive-sum-subarray) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/Aki-max-min/LeetCode/tree/master/3702-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aki-max-min/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -48,6 +49,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aki-max-min/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3625-stone-removal-game](https://github.com/Aki-max-min/LeetCode/tree/master/3625-stone-removal-game) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/Aki-max-min/LeetCode/tree/master/3702-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aki-max-min/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -164,4 +166,12 @@
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Aki-max-min/LeetCode/tree/master/2295-replace-elements-in-an-array) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aki-max-min/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aki-max-min/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
