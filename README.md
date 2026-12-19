@@ -7,6 +7,7 @@
 | [1396-count-servers-that-communicate](https://github.com/Aki-max-min/LeetCode/tree/master/1396-count-servers-that-communicate) |
 | [1477-product-of-the-last-k-numbers](https://github.com/Aki-max-min/LeetCode/tree/master/1477-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aki-max-min/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aki-max-min/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2201-valid-arrangement-of-pairs](https://github.com/Aki-max-min/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/Aki-max-min/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Aki-max-min/LeetCode/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -63,6 +64,7 @@
 ## String
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aki-max-min/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Aki-max-min/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aki-max-min/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/Aki-max-min/LeetCode/tree/master/3860-resulting-string-after-adjacent-removals) |
@@ -174,4 +176,8 @@
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aki-max-min/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aki-max-min/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
