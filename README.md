@@ -45,6 +45,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Aki-max-min/LeetCode/tree/master/0319-bulb-switcher) |
 | [1307-ugly-number-iii](https://github.com/Aki-max-min/LeetCode/tree/master/1307-ugly-number-iii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/Aki-max-min/LeetCode/tree/master/1477-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aki-max-min/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -180,4 +181,8 @@
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aki-max-min/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Aki-max-min/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
